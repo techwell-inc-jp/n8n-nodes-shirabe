@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-shirabe.shirabe",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Data & Storage", "Development"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/techwell-inc-jp/n8n-nodes-shirabe?tab=readme-ov-file#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/techwell-inc-jp/n8n-nodes-shirabe?tab=readme-ov-file"
+			}
+		]
+	}
+}
